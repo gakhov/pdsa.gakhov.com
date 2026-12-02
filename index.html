@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Probabilistic Data Structures and Algorithms for Big Data Applications · Andrii Gakhov</title>
+  <meta name="description" content="A technical book about popular space-efficient data structures and fast algorithms that are extremely useful in modern Big Data applications.">
+  <meta name="author" content="Andrii Gakhov">
+  <link rel="canonical" href="https://pdsa.gakhov.com/">
+  <meta property="og:type" content="book">
+  <meta property="og:title" content="Probabilistic Data Structures and Algorithms for Big Data Applications">
+  <meta property="og:description" content="A technical book about popular space-efficient data structures and fast algorithms that are extremely useful in modern Big Data applications.">
+  <meta property="og:url" content="https://pdsa.gakhov.com/">
+  <meta property="og:image" content="https://pdsa.gakhov.com/assets/images/pdsa-en.webp">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/gakhov.css?v=d64e5c3d">
+  <link rel="stylesheet" href="/assets/css/site.css?v=d64e5c3d">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Probabilistic Data Structures and Algorithms for Big Data Applications",
+    "author": {"@type": "Person", "name": "Andrii Gakhov", "url": "https://gakhov.com/"}, "inLanguage": "en",
+    "datePublished": "2019", "publisher": "Books on Demand", "numberOfPages": 220, "isbn": "9783748190486",
+    "url": "https://pdsa.gakhov.com/", "image": "https://pdsa.gakhov.com/assets/images/pdsa-en.webp"}</script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">PDSA<small>by Andrii Gakhov</small></a>
+    <nav class="nav" aria-label="Sections"><a href="#book">The book</a><a href="#contents">Contents</a><a href="#editions">Editions</a><a href="#buy">Buy</a><a href="#preview">Preview</a><a href="#errata">Errata</a></nav>
+  </header>
+  <main>
+    <section class="intro" id="book">
+      <div class="book">
+        <img class="cover" src="/assets/images/pdsa-en.webp" width="480" height="683" alt="Cover of Probabilistic Data Structures and Algorithms for Big Data Applications">
+        <div>
+          <p class="kicker">Andrii Gakhov · 2019</p>
+          <h1>Probabilistic Data Structures and Algorithms</h1>
+          <p class="subtitle">for Big Data Applications</p>
+          <p class="lede">A technical book about popular space-efficient data structures and fast algorithms that are extremely useful in modern Big Data applications.</p>
+          <dl class="facts"><dt>Author</dt><dd>Andrii Gakhov</dd><dt>Published</dt><dd>2019, Books on Demand (BoD)</dd><dt>Paperback</dt><dd>ISBN 978-3-7481-9048-6, 220 pages</dd><dt>E-book</dt><dd>Kindle, ASIN B07MYKTY8W</dd><dt>Editions</dt><dd>English, Russian, Ukrainian</dd></dl>
+          <p class="actions"><a class="button" href="#buy">Where to buy</a><a class="button ghost" href="#preview">Free preview</a></p>
+          <p class="award"><a href="https://bookauthority.org/books/best-probabilistic-algorithms-ebooks?t=bt1yjo&amp;s=award&amp;book=3748190484"><img src="/assets/images/bookauthority-award.webp" width="240" height="220" alt="BookAuthority: Best Probabilistic Algorithms eBooks of All Time — Winner"></a></p>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <h2>About the book</h2>
+      <div class="prose-width">
+      <p>Probabilistic data structures is a common name for data structures based mostly on different hashing techniques. Unlike regular (or deterministic) data structures, they always provide approximated answers but with reliable ways to estimate possible errors. Fortunately, the potential losses or errors are fully compensated for by extremely low memory requirements, constant query time, and scaling, three factors that become important in Big Data applications.</p>
+      <p>While it is impossible to cover all the existing amazing solutions, this book is to highlight their common ideas and important areas of application, including membership querying, counting, stream mining, and similarity estimation.</p>
+      <p>The purpose of this book is to introduce technology practitioners, including software architects and developers, as well as technology decision makers to probabilistic data structures and algorithms. Reading this book, you will get a theoretical and practical understanding of probabilistic data structures and learn about their common uses.</p>
+      <ul><li><strong>Learn</strong> how to solve practical issues of massive data handling</li><li><strong>Master</strong> the theoretical aspects of probabilistic data structures</li><li><strong>Identify</strong> the right data structures for your particular problems</li></ul>
+      <p>This is not a book for scientists, but to gain the most out of it you will need to have basic mathematical knowledge and an understanding of the general theory of data structures and algorithms.</p>
+      </div>
+    </section>
+    <section id="contents">
+      <h2>Table of contents</h2>
+      <ol class="toc">
+        <li><h3>Hashing</h3><p>A brief overview of popular hash functions and hash tables that are widely used in probabilistic data structures.</p><ul><li>Cryptographic hash functions</li><li>Non-cryptographic hash functions</li><li>Hash tables</li></ul></li>
+        <li><h3>Membership</h3><p>The most well-known probabilistic data structures that are used to answer approximate membership queries.</p><ul><li>Bloom filter</li><li>Counting Bloom filter</li><li>Quotient filter</li><li>Cuckoo filter</li></ul></li>
+        <li><h3>Cardinality</h3><p>Data structures that allow to estimate the number of unique elements in a dataset.</p><ul><li>Linear Counting</li><li>Probabilistic Counting</li><li>LogLog and HyperLogLog</li></ul></li>
+        <li><h3>Frequency</h3><p>Solutions for common problems in streaming applications, such as finding the frequency of an element, filtering the most frequent elements in the stream, detecting trending elements.</p><ul><li>Majority algorithm</li><li>Frequent algorithm</li><li>Count Sketch</li><li>Count–Min Sketch</li></ul></li>
+        <li><h3>Rank</h3><p>Data structures to estimate quantiles and percentiles in a data stream using only one pass through the data.</p><ul><li>Random sampling</li><li>q-digest</li><li>t-digest</li></ul></li>
+        <li><h3>Similarity</h3><p>How to efficiently solve the nearest neighbor problem for large datasets using sub-linear in time solutions.</p><ul><li>Locality-sensitive hashing</li><li>MinHash</li><li>SimHash</li></ul></li>
+      </ol>
+    </section>
+    <section id="editions">
+      <h2>Editions</h2>
+      <ul class="covers editions">
+        <li>
+          <img src="/assets/images/pdsa-en.webp" width="480" height="683" alt="Cover of the English edition" loading="lazy">
+          <p class="kicker edition-lang">English</p>
+          <h3 lang="en">Probabilistic Data Structures and Algorithms for Big Data Applications</h3>
+          <dl class="facts"><dt>Published</dt><dd>2019</dd><dt>ISBN</dt><dd>978-3-7481-9048-6</dd><dt>Publisher</dt><dd>Books on Demand (BoD), Norderstedt</dd></dl>
+          <span class="links"><a href="https://www.bod.de/buchshop/probabilistic-data-structures-and-algorithms-for-big-data-applications-andrii-gakhov-9783748190486">BoD</a><a href="https://www.amazon.com/dp/3748190484">Amazon (paperback)</a><a href="https://www.amazon.com/dp/B07MYKTY8W">Kindle</a></span>
+        </li>
+        <li>
+          <img src="/assets/images/pdsa-ru.webp" width="480" height="683" alt="Cover of the Russian edition" loading="lazy">
+          <p class="kicker edition-lang">Russian</p>
+          <h3 lang="ru">Вероятностные структуры данных и алгоритмы в приложениях Big Data</h3>
+          <dl class="facts"><dt>Published</dt><dd>2022</dd><dt>ISBN</dt><dd>978-3-347-54322-5</dd></dl>
+          <p class="muted small">Store links follow soon.</p>
+        </li>
+        <li>
+          <img src="/assets/images/pdsa-ua.webp" width="480" height="683" alt="Cover of the Ukrainian edition" loading="lazy">
+          <p class="kicker edition-lang">Ukrainian</p>
+          <h3 lang="uk">Ймовірнісні структури даних та алгоритми у застосунках Big Data</h3>
+          <dl class="facts"><dt>Published</dt><dd>2024</dd><dt>ISBN</dt><dd>979-8-324-62041-7</dd></dl>
+          <p class="muted small">Store links follow soon.</p>
+        </li>
+      </ul>
+    </section>
+    <section id="buy">
+      <h2>Where to buy</h2>
+      <p class="muted">The English edition.</p>
+      <div class="stores">
+        <div><h3>Paperback</h3><p class="muted small">Published by BoD</p><ul><li><a href="https://www.amazon.com/dp/3748190484">United States</a></li><li><a href="https://www.amazon.ca/dp/3748190484">Canada</a></li><li><a href="https://www.amazon.com.mx/dp/3748190484">Mexico</a></li><li><a href="https://www.amazon.com.br/dp/3748190484">Brazil</a></li><li><a href="https://www.amazon.co.uk/dp/3748190484">United Kingdom</a></li><li><a href="https://www.amazon.de/dp/3748190484">Germany</a></li><li><a href="https://www.amazon.fr/dp/3748190484">France</a></li><li><a href="https://www.amazon.es/dp/3748190484">Spain</a></li><li><a href="https://www.amazon.it/dp/3748190484">Italy</a></li><li><a href="https://www.amazon.in/dp/3748190484">India</a></li><li><a href="https://www.amazon.co.jp/dp/3748190484">Japan</a></li><li><a href="https://www.amazon.com.au/dp/3748190484">Australia</a></li><li><a href="https://www.bod.de/buchshop/probabilistic-data-structures-and-algorithms-for-big-data-applications-andrii-gakhov-9783748190486">BoD, the publisher (free delivery in the EU)</a></li><li><a href="https://www.thalia.de/shop/home/artikeldetails/ID141736755.html">Thalia</a></li></ul></div>
+        <div><h3>E-book</h3><p class="muted small">Kindle, exclusively at Amazon</p><ul><li><a href="https://www.amazon.com/dp/B07MYKTY8W">United States</a></li><li><a href="https://www.amazon.ca/dp/B07MYKTY8W">Canada</a></li><li><a href="https://www.amazon.com.mx/dp/B07MYKTY8W">Mexico</a></li><li><a href="https://www.amazon.com.br/dp/B07MYKTY8W">Brazil</a></li><li><a href="https://www.amazon.co.uk/dp/B07MYKTY8W">United Kingdom</a></li><li><a href="https://www.amazon.de/dp/B07MYKTY8W">Germany</a></li><li><a href="https://www.amazon.fr/dp/B07MYKTY8W">France</a></li><li><a href="https://www.amazon.es/dp/B07MYKTY8W">Spain</a></li><li><a href="https://www.amazon.it/dp/B07MYKTY8W">Italy</a></li><li><a href="https://www.amazon.nl/dp/B07MYKTY8W">Netherlands</a></li><li><a href="https://www.amazon.in/dp/B07MYKTY8W">India</a></li><li><a href="https://www.amazon.co.jp/dp/B07MYKTY8W">Japan</a></li><li><a href="https://www.amazon.com.au/dp/B07MYKTY8W">Australia</a></li></ul></div>
+      </div>
+    </section>
+    <section id="preview">
+      <h2>Free preview</h2>
+      <p class="prose-width">Read the first pages: the preface, the table of contents and the beginning of the
+      first chapter.</p>
+      <p class="actions"><a class="button" href="/downloads/pds-book-preview.pdf">Download the preview (PDF, 0.8 MB)</a><a class="button ghost" href="https://books.google.de/books?id=PWOHDwAAQBAJ">Google Books</a></p>
+    </section>
+    <section id="author">
+      <h2>About the author</h2>
+      <div class="person small">
+        <img src="/assets/images/gakhov.jpg" width="200" height="200" alt="Portrait of Andrii Gakhov">
+        <div class="prose-width"><p>Andrii Gakhov is a mathematician and software engineer holding a Ph.D. in mathematical modeling and numerical methods. He has been a teacher in the School of Computer Science at V. N. Karazin Kharkiv National University in Ukraine for a number of years and currently works as CTO at ferret go GmbH, the leading community moderation, automation, and analytics company in Germany. His fields of interest include machine learning, stream mining, data analysis, and distributed systems. He is also the author of “Beyond Clocks: Time, Causality, and State in Distributed Systems”.</p><span class="links"><a href="https://gakhov.com/">gakhov.com</a><a href="https://gakhov.com/author/">Other books</a><a href="https://github.com/gakhov/pdsa">pdsa library on GitHub</a><a href="https://www.linkedin.com/in/gakhov">LinkedIn</a><a href="https://x.com/gakhov">X</a><a href="https://amazon.com/author/gakhov">Amazon author page</a></span></div>
+      </div>
+    </section>
+    <section id="errata">
+      <h2>Errata</h2>
+      <p class="prose-width">Found an error that is not in the list below? Please write to
+      <a href="mailto:pdsa@gakhov.com?subject=PDSA%20Book%20Error">pdsa@gakhov.com</a>. Once it is confirmed and fixed, it appears here.</p>
+      <div class="table-wrap"><table class="errata">
+        <thead><tr><th>Edition</th><th>Location</th><th>Original text</th><th>Corrected text</th></tr></thead>
+        <tbody>
+          <tr><td>1st, 2019</td><td>p. vii</td><td class='was'>footnote “What Is Big Data? https://www.ibm.com/software/data/bigdata/what-is-big-data.html”</td><td>[removed]</td></tr>
+          <tr><td>1st, 2019</td><td>p. 31</td><td class='was'>“… by bitwise XOR, however …”</td><td>“… by bitwise <strong>AND</strong>, however …”</td></tr>
+          <tr><td>1st, 2019</td><td>p. 38, Algorithm 2.8</td><td class='was'><math><mi mathvariant="bold">QF</mi><mo>[</mo><mi>i</mi><mo>]</mo><mo>←</mo><mi>prev</mi><mo>[</mo><mi>i</mi><mo>]</mo></math></td><td><math><mi mathvariant="bold">QF</mi><mo>[</mo><mi>i</mi><mo>]</mo><mo>←</mo><mi>prev</mi></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 41, Example 2.9</td><td class='was'>… 16-bit fingerprints …</td><td>… <strong>32</strong>-bit fingerprints …</td></tr>
+          <tr><td>1st, 2019</td><td>p. 41, Example 2.9</td><td class='was'><math><mrow><mi>h</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mrow><mi>MurmurHash3</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>mod</mo><mn>16</mn></math></td><td><math><mrow><mi>h</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mrow><mi>MurmurHash3</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 41, Example 2.9</td><td class='was'><math><mi>p</mi><mo>=</mo><mn>13</mn></math></td><td><math><mi>p</mi><mo>=</mo><mn>29</mn></math></td></tr>
+          <tr><td>1st, 2019</td><td>pp. 41, 43, Example 2.9</td><td class='was'><math><msup><mn>2</mn><mn>13</mn></msup></math></td><td><math><msup><mn>2</mn><mn>29</mn></msup></math></td></tr>
+          <tr><td>1st, 2019</td><td>pp. 42–45</td><td class='was'>… remainder <math><msub><mi>f</mi><mi>q</mi></msub></math> …</td><td>… remainder <math><msub><mi>f</mi><mi>r</mi></msub></math> …</td></tr>
+          <tr><td>1st, 2019</td><td>p. 62, Example 3.1</td><td class='was'>“… of unique elements is 23 GB.”</td><td>“… of unique elements is <strong>2.3</strong> GB.”</td></tr>
+          <tr><td>1st, 2019</td><td>p. 65, Algorithm 3.2</td><td class='was'><math><mrow><mi mathvariant="bold">Add</mi><mo>(</mo><mi>e</mi><mo>,</mo><mi>LINEARCOUNTER</mi><mo>)</mo></mrow></math></td><td><math><mrow><mi mathvariant="bold">Add</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>LINEARCOUNTER</mi><mo>)</mo></mrow></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 66, Example 3.3</td><td class='was'><math><mi>V</mi><mo>=</mo><mfrac><mn>9</mn><mn>16</mn></mfrac><mo>=</mo><mn>0.5625</mn></math></td><td><math><mi>V</mi><mo>=</mo><mfrac><mn>7</mn><mn>16</mn></mfrac><mo>=</mo><mn>0.4375</mn></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 66, Example 3.3</td><td class='was'>“… which is pretty close to …”</td><td>“… which is close but overestimates …”</td></tr>
+          <tr><td>1st, 2019</td><td>p. 66, Example 3.3</td><td class='was'><math><mi>n</mi><mo>≈</mo><mo>−</mo><mn>16</mn><mo>·</mo><mi>ln</mi><mn>0.5625</mn><mo>≈</mo><mn>9.206</mn></math></td><td><math><mi>n</mi><mo>≈</mo><mo>−</mo><mn>16</mn><mo>·</mo><mi>ln</mi><mn>0.4375</mn><mo>≈</mo><mn>13.22</mn></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 67</td><td class='was'>… a fixed constant <math><mrow><mi>O</mi><mo>(</mo><mi>N</mi><mo>)</mo></mrow></math>, where <math><mi>N</mi></math> is the total number of elements, including duplicates. Thus, the algorithm has <math><mrow><mi>O</mi><mo>(</mo><mi>N</mi><mo>)</mo></mrow></math> time complexity.</td><td>… a fixed constant, and thus the algorithm has <math><mrow><mi>O</mi><mo>(</mo><mi>N</mi><mo>)</mo></mrow></math> time complexity, where <math><mi>N</mi></math> is the total number of elements, including duplicates.</td></tr>
+          <tr><td>1st, 2019</td><td>p. 81, Formula 3.12</td><td class='was'><math display="block"><mi>n̂</mi><mo>≈</mo><msub><mi>α</mi><mi>m</mi></msub><mo>·</mo><msup><mi>m</mi><mn>2</mn></msup><mo>·</mo><mrow><mo>(</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></munderover><msup><mn>2</mn><mrow><mo>−</mo><mi>COUNTER</mi><mo>[</mo><mi>j</mi><mo>]</mo></mrow></msup><mo>)</mo></mrow></math></td><td><math display="block"><mi>n̂</mi><mo>≈</mo><msub><mi>α</mi><mi>m</mi></msub><mo>·</mo><msup><mi>m</mi><mn>2</mn></msup><mo>·</mo><msup><mrow><mo>(</mo><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></munderover><msup><mn>2</mn><mrow><mo>−</mo><mi>COUNTER</mi><mo>[</mo><mi>j</mi><mo>]</mo></mrow></msup><mo>)</mo></mrow><mrow><mo>−</mo><mn>1</mn></mrow></msup></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 96, Example 4.2</td><td class='was'>“… 500 billion …”</td><td>“… 500 <strong>m</strong>illion …”</td></tr>
+          <tr><td>1st, 2019</td><td>p. 109, Example 4.5</td><td class='was'><math><msub><mi>s</mi><mn>1</mn></msub><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>1</mn><mo>,</mo><msub><mi>s</mi><mn>2</mn></msub><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>1</mn><mo>,</mo><msub><mi>s</mi><mn>2</mn></msub><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>1</mn></math></td><td><math><msub><mi>s</mi><mn>1</mn></msub><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>1</mn><mo>,</mo><msub><mi>s</mi><mn>2</mn></msub><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mn>1</mn><mo>,</mo><msub><mi>s</mi><mn>3</mn></msub><mo>(</mo><mn>4</mn><mo>)</mo><mo>=</mo><mo>−</mo><mn>1</mn></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 135, Example 5.3</td><td class='was'>“… remaining empty buffer <math><msub><mi>B</mi><mn>2</mn></msub></math>.”</td><td>“… remaining empty buffer <math><msub><mi>B</mi><mn>4</mn></msub></math>.”</td></tr>
+          <tr><td>1st, 2019</td><td>p. 159, Example 5.10</td><td class='was'><math><mrow><mi>q</mi><mo>(</mo><msub><mi>c</mi><mn>3</mn></msub><mo>)</mo></mrow><mo>+</mo><mfrac><mn>1</mn><mn>20</mn></mfrac><mo>=</mo><mfrac><mrow><mn>6</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>1</mn></mrow><mn>20</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>20</mn></mfrac><mo>=</mo><mn>0.95</mn></math></td><td><math><mrow><mi>q</mi><mo>(</mo><msub><mi>c</mi><mn>3</mn></msub><mo>)</mo></mrow><mo>−</mo><mfrac><mn>1</mn><mn>20</mn></mfrac><mo>=</mo><mfrac><mrow><mn>6</mn><mo>+</mo><mn>11</mn><mo>+</mo><mn>1</mn></mrow><mn>20</mn></mfrac><mo>−</mo><mfrac><mn>1</mn><mn>20</mn></mfrac><mo>=</mo><mn>0.85</mn></math></td></tr>
+          <tr><td>1st, 2019</td><td>p. 173, Example 6.8</td><td class='was'><math display="block"><mrow><mi>c</mi><mo>(</mo><msub><mi>d</mi><mn>1</mn></msub><mo>,</mo><msub><mi>d</mi><mn>4</mn></msub><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mn>255</mn><mo>·</mo><mn>0</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>191</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>255</mn></mrow><mrow><mn>255</mn><mo>·</mo><mn>255</mn></mrow></mfrac><mo>=</mo><mn>0</mn></math></td><td><math display="block"><mrow><mi>c</mi><mo>(</mo><msub><mi>d</mi><mn>1</mn></msub><mo>,</mo><msub><mi>d</mi><mn>4</mn></msub><mo>)</mo></mrow><mo>=</mo><mfrac><mrow><mn>255</mn><mo>·</mo><mn>0</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>191</mn><mo>+</mo><mn>0</mn><mo>·</mo><mn>255</mn></mrow><mrow><msqrt><mrow><msup><mn>255</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><msup><mn>0</mn><mn>2</mn></msup></mrow></msqrt><mo>·</mo><msqrt><mrow><msup><mn>0</mn><mn>2</mn></msup><mo>+</mo><msup><mn>191</mn><mn>2</mn></msup><mo>+</mo><msup><mn>255</mn><mn>2</mn></msup></mrow></msqrt></mrow></mfrac><mo>=</mo><mn>0</mn></math></td></tr>
+        </tbody></table></div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p><b>Probabilistic Data Structures and Algorithms</b> for Big Data Applications</p>
+      <p>© 2019–2026 <a href="https://gakhov.com/">Andrii Gakhov</a> · <a href="mailto:pdsa@gakhov.com">pdsa@gakhov.com</a></p>
+    </div>
+    <div>
+      <p><b>Impressum</b>: Andrii Gakhov · Eintrachtstr. 1 · 13187 Berlin</p>
+      <p><b>Privacy</b>: this site sets no cookies and loads no third-party content.</p>
+    </div>
+  </footer>
+</body>
+</html>

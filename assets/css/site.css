@@ -1,0 +1,6 @@
+/* pdsa.gakhov.com: the accent is a chalk-board slate blue; everything else is gakhov.css (shared). */
+:root { --accent: #2f5d73; }
+@media (prefers-color-scheme: dark) { :root { --accent: #8fc1d9; --accent-ink: #0f1a20; } }
+.award img { width: 120px; height: auto; display: block; }
+.editions .facts { margin: 0.4rem 0; font-size: 0.9rem; }
+.edition-lang { margin-top: 0.85rem; }
