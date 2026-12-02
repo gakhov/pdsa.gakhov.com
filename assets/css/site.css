@@ -4,3 +4,4 @@
 .award img { width: 120px; height: auto; display: block; }
 .editions .facts { margin: 0.4rem 0; font-size: 0.9rem; }
 .edition-lang { margin-top: 0.85rem; }
+.nowrap { white-space: nowrap; }
